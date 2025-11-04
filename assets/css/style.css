@@ -1,0 +1,302 @@
+
+*{
+        padding: 0;
+        margin: 0;
+    }
+    .nav{
+        height: 90px;
+        width: 100%;
+        background-color: #333;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    /* nav ul ko flex kiya  */
+    .nav ul {
+        list-style-type: none;
+        display: flex;
+        align-items: center;
+        gap: 34px;
+       
+    }
+    a{
+        text-decoration: none;
+        color: white;
+        
+    }
+    a:hover{
+        color: black;
+
+    }
+    .logo h1{
+        font-family: "Miniver", cursive;
+        font-weight: 400;
+        font-style: normal;
+        color: white;
+    }
+    .logo h1:hover{
+        color:red;
+    }
+    li{
+        font-size: 20px;
+        /* background-color: grey; */
+        border-radius: 10px;
+        /* height: 90px; */
+        /* display: flex; */
+        /* align-items: center; */
+    }
+    /* li:hover{
+        background-color: cadetblue;
+    } */
+     
+    /* main cheez ya ha 'nav li ko display block'*/
+    .navbar li{
+        list-style: none;
+        /* display: flex; */
+        display: block;
+    }
+
+   
+    .active{
+        background-color: rgb(63, 172, 63);
+        height: 90px;
+        display: flex;
+        align-items: center;
+        border-radius: 290px;
+    }
+    .pro{
+        
+        /* background-color: blue; */
+        height: 90px;
+        display: flex;
+        align-items: center;
+        border-radius: 10px;
+    }
+
+    li a:hover:not(.active){
+        background-color: rgb(227, 194, 8);
+        border-radius: 10px;
+        /* color: white;     */
+    }
+
+    
+    .icon{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .icon i{
+        color: white;
+        font-size: 30px;
+    }
+    .icon i:hover{
+        color: red;
+    }
+
+    .dropdown-content{
+        display: none;
+        position: absolute;
+        background-color: grey;
+        min-width: 160px;
+        box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+        /* z-index: 1; */
+    }
+    .dropdown-content a{
+        color: black;
+        padding: 12px 16px;
+        display: block;
+        text-align: left;
+    }
+    
+    .dropdown-menu:hover .dropdown-content{
+        display: block;
+    }
+    .dropdown-content:hover a{
+        color: white;
+    }
+
+   
+
+
+.container h1{
+    font-size: 50px;
+    font-family: 'Miniver',cursive;
+    padding-top: 150px;
+    padding-left: 30px;
+    color: white;
+}
+.para p{
+    font-family: "Karla", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 30px;
+    color: white;
+    padding-top: 20px;
+    padding-left: 60px;
+    text-align: left;
+}
+.btn{
+    padding-top: 60px;
+    
+}
+/* .btn input button:hover{
+    background-color: blue;
+    color: red;
+
+} */
+
+#btn1{
+    background-color: yellow;
+    border: 1px solid black;
+    height: 55px;
+    width: 300px;
+    font-size: 20px;
+    margin-left: 80px;
+    border-radius: 50px;
+    box-shadow: 5px 4px 5px #C0C0C0;
+   }
+
+#btn2{
+    background-color: black;
+    border: 1px solid white;
+    color: white;
+    width: 300px;
+    height: 55px;
+    font-size: 20px;
+    border-radius: 50px;
+    box-shadow: 5px 4px 5px #C0C0C0;  
+}
+
+.sec{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.sech{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+.sech h1{
+    
+    /* border-bottom: 2px solid red; */
+    width: 170px;
+    /* position: absolute; */
+    /* margin-top: -2.5em; */
+}
+.hrow{
+    height: 10px;
+    width: 30px;
+    border-bottom: 5px solid rgba(255, 230, 0, 0.707);
+    position: absolute;
+    padding-bottom: 20px;
+    padding-top: 10px;
+}
+
+.section h3,p,h6{
+    padding: 5px;
+}
+
+#b1{
+    background-color: rgb(255, 230, 0);
+    padding: 15px 35px;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    border-radius: 4px;
+    color:black;
+    margin: 50px;
+    font-weight: bold;
+    box-shadow: 5px 5px 10px 15px #C0C0C0;
+}
+.sech2 h1{
+    width: 250px;
+}
+.sech2{
+    padding-top: 20px;
+}
+.hrow2{
+    /* height: 10px; */
+    width: 40px;
+    border-bottom: 5px solid rgba(255, 230, 0, 0.707);
+    position: absolute;
+    margin-left: 4px;
+    /* padding-bottom: 20px;
+    padding-top: 10px; */
+}
+
+.career{
+    color: #E8E8E8;
+}
+.box{
+    background-color: gray;
+    padding:20px;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    vertical-align: middle;
+    text-align: center;
+}
+
+
+
+
+.sech3 h1{
+    text-align: center;
+    width: 350px;
+}
+.sech3{
+    padding-top: 20px;
+}
+.cap img{
+    padding-bottom: 100px;
+}
+.bgcap{
+    background-color: #E8E8E8;
+}
+.lead h2,p{
+    text-align: center;
+    padding-bottom: 5px;
+}
+.lead{
+    padding-bottom: 20px;
+}
+.cg{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px;
+    background-color: grey;
+}
+.cg p{
+    text-align: left;
+}
+
+.cg img{
+    border-radius: 5px;
+}
+.cg p{
+    padding-top: 10px;
+}
+
+
+.t table tr th,td{
+    vertical-align: top;
+}
+.t th{
+    text-align: left;
+}
+.t{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 100px;
+
+}
+
+
+.n{
+    background-color: 	#C0C0C0;
+    margin: 10px;
+}
